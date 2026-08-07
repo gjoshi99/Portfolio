@@ -821,7 +821,3 @@ console.log("%cWelcome 👋","font-size:24px;color:#3b82f6;font-weight:bold;");
 console.log("%cPortfolio designed & developed by Shpat Gjoshi.","font-size:16px;color:white;");
 
 console.log("%cThanks for checking the source code.","font-size:14px;color:#60a5fa;");
-
-/* =======================================================
-   END
-=======================================================*/
